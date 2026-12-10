@@ -1,0 +1,6 @@
+scenario,uptake_u_pct,uptake_ui_low,uptake_ui_high,max_reduction_e50_pct,max_reduction_e50_ui_low,max_reduction_e50_ui_high,max_reduction_e100_pct,max_reduction_e100_ui_low,max_reduction_e100_ui_high,effectiveness_needed_pct,effectiveness_needed_ui_low,effectiveness_needed_ui_high,reachable
+Observed,7.6,6.0,9.4,3.3,2.5,4.1,6.5,5.0,8.2,618.4,495.2,805.2,no
+All flagged hospitalizations reviewed (d = 1),15.1,12.1,18.4,6.5,5.0,8.1,13.0,10.1,16.1,311.1,251.2,401.9,no
+All recommendations accepted (a = 1),29.5,26.6,32.3,12.7,10.8,14.4,25.4,21.6,28.7,159.4,141.0,187.8,no
+"Both repaired (d = 1, a = 1)",58.6,54.2,62.9,25.2,21.7,28.1,50.5,43.4,56.2,80.2,72.1,93.3,yes
+Oracle: every flagged hospitalization treated (u = 1),100.0,100.0,100.0,43.1,37.8,46.6,86.2,75.6,93.2,47.0,43.4,53.5,yes

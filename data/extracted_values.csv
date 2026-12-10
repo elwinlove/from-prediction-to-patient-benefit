@@ -1,0 +1,26 @@
+framework_step,quantity,symbol,trial,value,location_in_source
+Trial population,Hospitalizations or patients analyzed,,CLOT,"17,427 hospitalizations: 8,717 intervention, 8,710 control",Results; Table 1
+Trial population,Hospitalizations or patients analyzed,,AI-ECG,"15,965 patients: 8,001 intervention, 7,964 control",Fig. 1; Table 1
+Trial population,Flagged as high risk,,CLOT,"974 of 8,717 (11.2%) intervention; 932 of 8,710 (10.7%) control; threshold: predicted risk ≥ 2.5%",Results (counts); Abstract (threshold)
+Trial population,Flagged as high risk,,AI-ECG,"709 of 8,001 (8.9%) intervention; 688 of 7,964 (8.6%) control; threshold at the 95th percentile of hospital risk",Table 1 (counts); Methods (threshold)
+1. Detect,Discrimination in the trial,,CLOT,C statistic 0.799,Results
+1. Detect,Discrimination in the trial,,AI-ECG,AUC 0.886,Results; Extended Data Fig. 2c
+1. Detect,Share of control-group events in flagged patients,f,CLOT,50 of 58 HA-VTE events (86.2%),Results
+1. Detect,Share of control-group events in flagged patients,f,AI-ECG,49.5% of control-group deaths,Discussion
+1. Detect,Event risk among flagged control patients,p,CLOT,50 of 932 (5.4%),Table 3
+1. Detect,Event risk among flagged control patients,p,AI-ECG,23.0% cumulative 90-day mortality,Fig. 2b
+2. Deliver,Share of flagged patients whose alert reached a clinician able to act,d,CLOT,490 of 974 reviewed (50.3%); weekday review only,Results; Limitations
+2. Deliver,Share of flagged patients whose alert reached a clinician able to act,,AI-ECG,"Immediate smartphone message to the attending physician, once per patient; 709 alerts to 39 physicians in 4.5 months, about 4 per physician per month; share read NR",Methods (delivery); Discussion (alert volume)
+3. Decide,Share of reviewed patients for whom the action was recommended,r,CLOT,287 of 490 (58.6%); 203 not candidates,Results; eTable 5
+3. Decide,Share of reviewed patients for whom the action was recommended,,AI-ECG,NR; individual physician responses not captured,Discussion
+3. Decide,Share of recommendations accepted,a,CLOT,74 of 287 (25.8%); reasons for declining,Results; eTable 6
+3. Decide,Share of recommendations accepted,,AI-ECG,Not applicable; no single recommended action,Methods
+4. Act,Share of flagged patients who received the intervention,u,CLOT,74 of 974 (7.6%),Derived: u = d × r × a
+4. Act,Share of flagged patients who received the intervention,,AI-ECG,"NR; in flagged patients, ICU admission within 3 days 16.9% vs 12.5% and echocardiography within 7 days 44.6% vs 34.9% (alert vs control)",Table 2
+5. Benefit,"Primary outcome, intervention vs control",,CLOT,"HA-VTE 77 of 8,717 (0.9%) vs 58 of 8,710 (0.7%); RD 2.2 per 1,000 (95% CI -0.4 to 4.8)",Table 2
+5. Benefit,"Primary outcome, intervention vs control",,AI-ECG,90-day mortality 3.6% vs 4.3%; HR 0.83 (95% CI 0.70-0.99),Abstract; Fig. 2a
+5. Benefit,Outcome among flagged patients,,CLOT,"HA-VTE when prophylaxis was recommended and started: 7 of 74 (9.5%); recommended, not started: 9 of 213 (4.2%)",Table 3
+5. Benefit,Outcome among flagged patients,,AI-ECG,90-day mortality 16.0% vs 23.0% (alert vs control); HR 0.69 (95% CI 0.53-0.90),Fig. 2b
+5. Benefit,Planned effect used for the sample size,,CLOT,"10 to 5.95 HA-VTE per 1,000 hospitalizations (40.5% relative reduction)",Methods
+5. Benefit,Planned effect used for the sample size,,AI-ECG,Not used in this analysis,
+External,Effectiveness of anticoagulant prophylaxis in adult medical inpatients,e (reference range),Adult inpatients (meta-analysis),"53%-57% relative risk reduction: symptomatic deep vein thrombosis RR 0.47, any pulmonary embolism RR 0.43","Dentali et al., 2007; Abstract"
